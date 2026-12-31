@@ -11,9 +11,9 @@ export default function ProfileHero({ about = false }) {
     >
       <div className="hero-content flex gap-6">
         <img
-          className={`hero-photo h-50 w-50 shrink-0 rounded-lg ${about ? "object-cover" : "hero-logo object-contain p-3"}`}
-          src={about ? "/assets/portrait.jpg" : "/assets/zfalcon-transparent.png"}
-          alt={about ? "Portrait of Isaac" : "Zfalcon falcon mark"}
+          className="hero-photo hero-logo h-50 w-50 shrink-0 rounded-lg object-contain p-3"
+          src="/assets/zfalcon-transparent.png"
+          alt="Zfalcon falcon mark"
           width="200"
           height="200"
         />
