@@ -29,5 +29,5 @@ To enable the contact form, copy `.env.example` to `.env.local` and set `VITE_CO
 ```sh
 npm run build
 ```
-# fzalcon
+
 # fzalcon
